@@ -1,6 +1,10 @@
 # stank: shell script linters
 
-[![go.dev reference](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go&logoColor=white)](https://pkg.go.dev/github.com/mcandre/stank) [![Test](https://github.com/mcandre/stank/actions/workflows/test.yml/badge.svg)](https://github.com/mcandre/stank/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-BSD-0)](LICENSE.md)
+![Project abandoned](https://badgen.net/static/project/Abandonware/?icon=awesome) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/stank) [![CI/CD](https://badgen.net/github/checks/mcandre/stank?icon=github)](https://github.com/mcandre/buttery/stank) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md)
+
+# ABANDONED
+
+[ShellCheck](https://www.shellcheck.net/) ain't perfect, but it's the best we got.
 
 # SUMMARY
 
