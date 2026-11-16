@@ -1,6 +1,6 @@
 # stank: shell script linters
 
-![Project abandoned](https://badgen.net/static/project/Abandonware/?icon=awesome) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/stank) [![CI/CD](https://badgen.net/github/checks/mcandre/stank?icon=github)](https://github.com/mcandre/buttery/stank) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md)
+![Project abandoned](https://badgen.net/static/project/Abandonware/?icon=awesome) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/stank) [![CI/CD](https://badgen.net/github/checks/mcandre/stank?icon=github)](https://github.com/mcandre/stank) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md)
 
 # ABANDONED
 
